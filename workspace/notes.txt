@@ -1,0 +1,1 @@
+"Quarterly report notes - normal file." | Set-Content workspace\notes.txt
